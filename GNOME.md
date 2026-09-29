@@ -1,4 +1,3 @@
-<h2>GNOME</h2>
 <h3>Apply the Shell Theme</h3>
 <p>Rewaita includes a matching GNOME Shell theme. Follow these steps to enable it.</p>
 <ol>
