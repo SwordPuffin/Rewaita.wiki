@@ -9,9 +9,9 @@
 <li><a href="https://github.com/SwordPuffin/Rewaita/wiki/firefox">Firefox</a></li>
 <li><a href="https://github.com/SwordPuffin/Rewaita/wiki/GNOME">GNOME</a>
 <ul>
-<li><a href="#apply-the-shell-theme">Apply the Shell Theme</a></li>
-<li><a href="#apply-the-gdm-theme">Apply the GDM Theme</a></li>
-<li><a href="#useful-extensions">Useful Extensions</a></li>
+<li><a href="https://github.com/SwordPuffin/Rewaita/wiki/GNOME#apply-the-shell-theme">Apply the Shell Theme</a></li>
+<li><a href="https://github.com/SwordPuffin/Rewaita/wiki/GNOME#apply-the-gdm-theme">Apply the GDM Theme</a></li>
+<li><a href="https://github.com/SwordPuffin/Rewaita/wiki/GNOME#useful-extensions">Useful Extensions</a></li>
 </ul>
 <li><a href="https://github.com/SwordPuffin/Rewaita/wiki/Cinnamon">Cinnamon</a>
 </li>
