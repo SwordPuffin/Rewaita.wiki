@@ -1,6 +1,5 @@
-<h2>Firefox</h2>
 <h3>Apply Theme to Firefox</h3>
-<p>First, enable <strong>Generate Firefox CSS Theme</strong> in the <strong>Fine Tune</strong> tab. After that, follow the steps below to set it up.</p>
+<p>First, enable <code>Generate Firefox CSS Theme</code> in the <code>Fine Tune</code> tab. After that, follow the steps below to set it up.</p>
 <ol>
 <li>
 <p><strong>Set any theme.</strong>
