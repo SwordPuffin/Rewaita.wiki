@@ -13,6 +13,7 @@
 <li><a href="#apply-the-gdm-theme">Apply the GDM Theme</a></li>
 <li><a href="#useful-extensions">Useful Extensions</a></li>
 </ul>
+<li><a href="#cinnamon">Cinnamon</a>
 </li>
 <li><a href="#get-involved">Get Involved</a></li>
 </ul>
