@@ -14,6 +14,7 @@
 <li><a href="https://github.com/SwordPuffin/Rewaita/wiki/GNOME#useful-extensions">Useful Extensions</a></li>
 </ul>
 <li><a href="https://github.com/SwordPuffin/Rewaita/wiki/Cinnamon">Cinnamon</a>
+<li><a href="https://github.com/SwordPuffin/Rewaita/wiki/Adw%E2%80%90GTK3">adw-gtk3</a>
 </li>
 <li><a href="#get-involved">Get Involved</a></li>
 </ul>
