@@ -39,5 +39,5 @@ Open <strong>GDM Settings → Appearance → Shell</strong> and choose <strong>R
 
 Extension | Description | Link
 -- | -- | --
-ArcMenu | Application menu for GNOME Shell. | Install
-Dash to Dock | Moves the overview dash into a persistent, themeable dock. | Install
+ArcMenu | Application menu for GNOME Shell. | [Install](https://extensions.gnome.org/extension/3628/arcmenu/)
+Dash to Dock | Moves the overview dash into a persistent dock. | [Install](https://extensions.gnome.org/extension/307/dash-to-dock/)
